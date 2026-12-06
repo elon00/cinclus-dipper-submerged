@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms cinclus_dipper_submerged_reentrancy_blocked
+#print axioms cinclus_dipper_submerged_underpaid_rejected
+#print axioms cinclus_dipper_submerged_zero_owner_rejected
+#print axioms cinclus_dipper_submerged_mint_preserves_cap
+#print axioms cinclus_dipper_submerged_mint_conserves_supply_diff
+end LeanVerify
